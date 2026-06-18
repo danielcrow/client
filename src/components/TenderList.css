@@ -1,0 +1,40 @@
+.tender-list {
+  margin-top: 2rem;
+}
+
+.tender-list-title {
+  color: #333;
+  margin-bottom: 1.5rem;
+  font-size: 1.5rem;
+}
+
+.tender-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 1.5rem;
+}
+
+.no-results {
+  text-align: center;
+  padding: 4rem 2rem;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.no-results h2 {
+  color: #666;
+  margin-bottom: 1rem;
+}
+
+.no-results p {
+  color: #999;
+}
+
+@media (max-width: 768px) {
+  .tender-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Made with Bob */
